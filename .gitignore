@@ -1,0 +1,30 @@
+# Python environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing and coverage
+.pytest_cache/
+.coverage*
+htmlcov/
+
+# Credentials and secrets
+Secrets/
+secrets/
+.env*
+*.json
+*.pem
+pgpass.conf
+
+# Generated data
+products.csv
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

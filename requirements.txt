@@ -1,0 +1,7 @@
+beautifulsoup4==4.15.0
+requests==2.34.2
+pandas==2.2.3
+gspread==6.2.1
+psycopg[binary]==3.3.11
+pytest==9.2.0
+pytest-cov==7.1.0
